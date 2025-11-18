@@ -1,5 +1,5 @@
 {
-  "name": "@mingzilla/pi-api-mcp-server",
+  "name": "@iflow-mcp/pi-api-mcp-server",
   "version": "1.0.9",
   "main": "build/index.js",
   "bin": "build/index.js",

@@ -1,9 +1,9 @@
 #!/usr/bin/env node
-import {McpServer, ResourceTemplate} from "@modelcontextprotocol/sdk/server/mcp.js";
-import {StdioServerTransport} from "@modelcontextprotocol/sdk/server/stdio.js";
-import {z} from "zod";
+import { McpServer, ResourceTemplate } from "@modelcontextprotocol/sdk/server/mcp.js";
+import { StdioServerTransport } from "@modelcontextprotocol/sdk/server/stdio.js";
+import { z } from "zod";
 import fetch from "node-fetch";
-import {Buffer} from 'buffer';
+import { Buffer } from 'buffer';
 // Logging
 const logError = (message) => {
     console.error(`ERROR: ${message}`);
